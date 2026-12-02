@@ -1,0 +1,14 @@
+{
+  "name": "EducaCap — Mural Escolar (MVP Acadêmico)",
+  "short_name": "EducaCap",
+  "description": "Mural demonstrativo de avisos e datas escolares da ACE VI.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#123a60",
+  "lang": "pt-BR",
+  "icons": [
+    {"src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
