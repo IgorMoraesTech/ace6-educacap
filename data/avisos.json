@@ -1,0 +1,57 @@
+[
+  {
+    "id": "exemplo-001",
+    "titulo": "Exemplo: comunicado para responsáveis",
+    "categoria": "Avisos",
+    "dataPublicacao": "2026-12-02",
+    "dataEvento": null,
+    "resumo": "Modelo de comunicado para informar famílias sobre um assunto da escola.",
+    "texto": "Este é um texto de demonstração. Em uma implantação real, a instituição poderá publicar aqui informações revisadas por uma pessoa autorizada. Nenhuma orientação deste exemplo representa comunicado oficial.",
+    "fonte": "Exemplo fictício para apresentação acadêmica.",
+    "exemplo": true
+  },
+  {
+    "id": "exemplo-002",
+    "titulo": "Exemplo: reunião com responsáveis",
+    "categoria": "Reuniões",
+    "dataPublicacao": "2026-12-02",
+    "dataEvento": "2026-12-15",
+    "resumo": "Ilustração de como seria anunciado um encontro da comunidade escolar.",
+    "texto": "Data meramente ilustrativa para testar o calendário. Se este sistema vier a ser adotado por uma instituição, substitua o exemplo por informações confirmadas antes de divulgar o endereço e o horário.",
+    "fonte": "Evento fictício para demonstração — não comparecer nesta data.",
+    "exemplo": true
+  },
+  {
+    "id": "exemplo-003",
+    "titulo": "Exemplo: informações sobre matrículas",
+    "categoria": "Matrículas",
+    "dataPublicacao": "2026-12-02",
+    "dataEvento": "2027-01-10",
+    "resumo": "Demonstra como concentrar orientações de matrícula em um só lugar.",
+    "texto": "O conteúdo e a data são fictícios. Consulte exclusivamente os canais oficiais da instituição para informações reais sobre documentos, prazos e etapas da matrícula.",
+    "fonte": "Data fictícia — não é prazo oficial.",
+    "exemplo": true
+  },
+  {
+    "id": "exemplo-004",
+    "titulo": "Exemplo: atividade escolar",
+    "categoria": "Eventos",
+    "dataPublicacao": "2026-12-02",
+    "dataEvento": "2027-01-20",
+    "resumo": "Exemplo de evento exibido automaticamente na agenda do mural.",
+    "texto": "Este exemplo apresenta uma atividade escolar hipotética. Não há programação real confirmada para a data apresentada. O registro pode ser alterado por quem mantém o repositório.",
+    "fonte": "Evento fictício para teste.",
+    "exemplo": true
+  },
+  {
+    "id": "exemplo-005",
+    "titulo": "Exemplo: orientação sobre serviços escolares",
+    "categoria": "Serviços",
+    "dataPublicacao": "2026-12-02",
+    "dataEvento": null,
+    "resumo": "Espaço para explicar um serviço e indicar o canal oficial de atendimento.",
+    "texto": "Uma instituição pode usar este formato para explicar como solicitar declarações, consultar horários de atendimento ou encontrar orientações. Não adicione dados pessoais dos alunos, senhas ou documentos privados ao arquivo público de avisos.",
+    "fonte": "Texto ilustrativo, sem vínculo institucional.",
+    "exemplo": true
+  }
+]
