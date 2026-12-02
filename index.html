@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123a60">
+  <meta name="description" content="MVP acadêmico de mural de comunicados e calendário escolar comunitário.">
+  <title>EducaCap | Mural Escolar</title>
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topbar">
+    <div class="container bar-inner">
+      <a class="brand" href="./" aria-label="EducaCap, início"><span class="brand-mark" aria-hidden="true">E</span><span>Educa<span class="accent">Cap</span></span></a>
+      <span class="top-label">Projeto acadêmico · ACE VI</span>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow">Mural escolar comunitário</span>
+          <h1>Informações escolares,<br><span>num só lugar.</span></h1>
+          <p>Consulte avisos, lembretes e datas importantes em uma página simples, acessível pelo celular.</p>
+          <a href="#avisos" class="primary-link">Explorar comunicados <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-panel" aria-label="Resumo do mural">
+          <div class="panel-icon" aria-hidden="true">▤</div>
+          <div class="panel-heading">Resumo do mural</div>
+          <div class="stats">
+            <div><strong id="totalAvisos">–</strong><span>comunicados</span></div>
+            <div><strong id="totalEventos">–</strong><span>datas na agenda</span></div>
+          </div>
+          <span class="hero-panel-note">Acesso gratuito · sem cadastro</span>
+        </div>
+      </div>
+    </section>
+    <div class="container"><div class="demo-alert" role="note"><strong>Versão demonstrativa.</strong> As informações iniciais são fictícias, para testes. Este site não é um canal oficial da rede municipal de ensino.</div></div>
+    <section id="avisos" class="container content-layout" aria-label="Comunicados e agenda">
+      <div class="feed">
+        <div class="section-title"><div><span class="eyebrow dark">Fique por dentro</span><h2>Comunicados</h2></div><span class="count-label" id="resultadoContagem" aria-live="polite"></span></div>
+        <div class="filters" role="search">
+          <label class="field search-field" for="busca"><span>Buscar</span><input id="busca" type="search" placeholder="Assunto, palavra-chave..." autocomplete="off"></label>
+          <label class="field category-field" for="categoria"><span>Categoria</span><select id="categoria"><option value="Todas">Todas</option><option value="Avisos">Avisos</option><option value="Matrículas">Matrículas</option><option value="Reuniões">Reuniões</option><option value="Eventos">Eventos</option><option value="Serviços">Serviços</option></select></label>
+        </div>
+        <div class="feed-actions"><label class="bookmark-toggle"><input type="checkbox" id="somenteFavoritos"> Somente salvos</label><button class="text-button" type="button" id="limparFiltros">Limpar filtros</button></div>
+        <div id="status" class="status" role="status" aria-live="polite">Carregando comunicados...</div>
+        <div id="listaAvisos" class="notice-list"></div>
+      </div>
+      <aside class="sidebar" aria-label="Agenda e orientações">
+        <div class="side-card"><div class="side-card-header"><span class="side-icon" aria-hidden="true">▦</span><h2>Próximas datas</h2></div><p class="side-description">Eventos e lembretes cadastrados no mural.</p><div id="listaEventos" class="event-list" aria-live="polite"></div></div>
+        <div class="side-card help-card"><div class="side-card-header"><span class="side-icon" aria-hidden="true">✓</span><h2>Confiabilidade digital</h2></div><p>Antes de seguir um link ou enviar documentos, confira se o comunicado vem de um canal oficial. Não informe senhas nem códigos recebidos por mensagem.</p><small>Conteúdo educativo da ACE 6.</small></div>
+      </aside>
+    </section>
+    <section class="container about"><h2>Sobre o projeto</h2><p>O EducaCap é um produto mínimo viável desenvolvido como atividade acadêmica de extensão do curso de Sistemas de Informação. Sua proposta é reunir comunicados e datas escolares, demanda identificada na escuta da comunidade. A adoção por uma instituição depende de validação e autorização.</p><div class="about-grid"><div><strong>Seguro</strong><span>Não solicita permissões nem dados pessoais.</span></div><div><strong>Transparente</strong><span>Os favoritos ficam apenas neste navegador.</span></div><div><strong>Acessível</strong><span>Funciona em celular e pode abrir offline após a primeira visita.</span></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><span><strong>EducaCap</strong> · MVP acadêmico da ACE VI</span><span>Sem anúncios · sem rastreamento · suporte acadêmico limitado ao semestre 2026.2</span></div></footer>
+  <dialog id="detalhe" aria-labelledby="detalheTitulo"><div class="dialog-content"><button id="fecharDetalhe" type="button" class="close-button" aria-label="Fechar detalhes">×</button><div id="detalheCategoria" class="tag"></div><h2 id="detalheTitulo"></h2><p id="detalheData" class="muted"></p><p id="detalheTexto" class="detail-body"></p><p id="detalheFonte" class="source-note"></p></div></dialog>
+  <noscript><div class="container status">Para visualizar os comunicados, habilite JavaScript neste navegador.</div></noscript>
+</body>
+</html>
